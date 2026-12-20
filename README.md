@@ -1,56 +1,47 @@
-<div align="center">
-
 # Pedro Gomes
 
-**Estudante de Análise e Desenvolvimento de Sistemas · Estagiário de TI · Java & Backend**
-
+**Estudante de ADS · Estagiário de TI na Embraer · Java & Backend**  
 São José dos Campos, SP
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+Estudo desenvolvimento de software com foco atual em Java e backend. No trabalho e nos projetos pessoais, uso o GitHub Copilot como ferramenta de apoio à programação.
 
-[LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [gomespedro544@gmail.com](mailto:gomespedro544@gmail.com)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [✉️ E-mail](mailto:gomespedro544@gmail.com)
 
 ---
 
 ### Destaques
 
-- **Minha Rotina em uso:** aplicativo pessoal para tarefas e Pomodoro, publicado na Vercel e com **16 contas criadas**.
-- **Java e backend:** projetos de estudo com Java, JDBC/MySQL e uma API REST desenvolvida durante o curso Java COMPLETO.
-- **IA no meu fluxo de programação:** uso GitHub Copilot como apoio em projetos pessoais e em tarefas técnicas no estágio. As atividades do trabalho são confidenciais.
+- **Projeto pessoal em uso:** Minha Rotina é uma aplicação web para tarefas e Pomodoro. Já tem **16 contas criadas**.
+- **Java:** estudo orientação a objetos, JDBC, Spring Boot e persistência com bancos relacionais em projetos pessoais e de curso.
+- **IA no desenvolvimento:** uso GitHub Copilot como apoio para construir e evoluir projetos. No estágio, também uso a ferramenta em tarefas técnicas.
 
 ### Projetos em destaque
 
-| Projeto | O que faz | Tecnologias / contexto |
+| Projeto | O que faz | Tecnologias e contexto |
 | --- | --- | --- |
-| [**Minha Rotina**](https://github.com/igomesz/minha-rotina) | Aplicação pessoal de tarefas, rotina e Pomodoro. PWA publicada na Vercel, com autenticação e sincronização. **16 contas criadas.** | Supabase · PWA · GitHub Copilot como apoio |
+| [**Minha Rotina**](https://github.com/igomesz/minha-rotina) | Aplicação pessoal de rotina, tarefas e Pomodoro, publicada como PWA na Vercel. Tem autenticação e sincronização de dados. **16 contas criadas.** | Supabase · PWA · GitHub Copilot como apoio |
 | [**Games Backlog**](https://github.com/igomesz/games-backlog) | Aplicação pessoal de console para cadastrar jogos, acompanhar status e horas jogadas e consultar estatísticas. | Java 17 · MySQL · JDBC · DAO · Streams |
-| [**Workshop Spring Boot + JPA**](https://github.com/igomesz/workshop-springboot4-jpa) | API REST de pedidos feita **como projeto de curso**, no Java COMPLETO do professor Nélio Alves. CRUD e organização em camadas. | Spring Boot 4 · JPA/Hibernate · PostgreSQL · Maven · Docker |
+| [**Workshop Spring Boot 4 + JPA**](https://github.com/igomesz/workshop-springboot4-jpa) | API REST de pedidos feita como **projeto do curso Java COMPLETO**, do professor Nélio Alves. CRUD e organização em camadas. | Spring Boot 4 · JPA/Hibernate · PostgreSQL · Maven · Docker |
 
 ### Projetos publicados
 
-- [Minha Rotina](https://github.com/igomesz/minha-rotina) — aplicação pessoal publicada na Vercel.
-- [Workshop Spring Boot + JPA](https://github.com/igomesz/workshop-springboot4-jpa) — projeto desenvolvido durante o curso, com deploy no Northflank.
+- [Minha Rotina](https://github.com/igomesz/minha-rotina) — projeto pessoal, publicado na Vercel.
+- [Workshop Spring Boot 4 + JPA](https://github.com/igomesz/workshop-springboot4-jpa) — projeto de curso, com deploy no Northflank.
 
-### Foco atual
+### O que estou estudando
 
-Concluindo o curso **Java COMPLETO**, do professor Nélio Alves, e estudando fundamentos de Java e desenvolvimento backend. Tenho experiência complementar com Salesforce e automação de processos.
+Estou cursando **Java COMPLETO — Programação Orientada a Objetos**, com Nélio Alves, e aprofundando fundamentos de Java e desenvolvimento backend. Tenho experiência complementar com Salesforce e automação de processos.
 
 ### Tecnologias presentes nos projetos
 
-**Java e backend**  
-![Java 17](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot 4](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA Hibernate](https://img.shields.io/badge/JPA%2FHibernate-59666C?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Java e backend**
 
-**Ferramentas e plataforma**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Java 17](https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot 4](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![JPA Hibernate](https://img.shields.io/badge/JPA%2FHibernate-59666C?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Ferramentas e plataforma**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-<div align="center">
-
-📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [gomespedro544@gmail.com](mailto:gomespedro544@gmail.com)
-
-</div>
+📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [E-mail](mailto:gomespedro544@gmail.com)
