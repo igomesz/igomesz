@@ -5,14 +5,15 @@ São José dos Campos, SP
 
 Estudo desenvolvimento de software com foco atual em Java e backend. No trabalho e nos projetos pessoais, uso o GitHub Copilot como ferramenta de apoio à programação.
 
-[LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [✉️ E-mail](mailto:gomespedro544@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrogomes-dev/)
 
 ---
 
 ### Destaques
 
-- **Projeto pessoal em uso:** Minha Rotina é uma aplicação web para tarefas e Pomodoro. Já tem **16 contas criadas**.
+- **Minha Rotina em uso:** aplicativo pessoal para tarefas e Pomodoro, publicado na Vercel e com **16 contas criadas**.
 - **Java:** estudo orientação a objetos, JDBC, Spring Boot e persistência com bancos relacionais em projetos pessoais e de curso.
+- **Salesforce:** concluí a trilha Salesforce Developer e tenho experiência com a plataforma no estágio.
 - **IA no desenvolvimento:** uso GitHub Copilot como apoio para construir e evoluir projetos. No estágio, também uso a ferramenta em tarefas técnicas.
 
 ### Projetos em destaque
@@ -40,7 +41,7 @@ Estou cursando **Java COMPLETO — Programação Orientada a Objetos**, com Nél
 
 **Ferramentas e plataforma**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
 ---
 
