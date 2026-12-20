@@ -1,28 +1,34 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=600&color=00F2FE&background=0D1117&center=true&vCenter=true&width=600&height=100&lines=Hey%2C+I'm+GomesDev!;Software+Engineering+Student;Java+Developer+in+Training" alt="Typing SVG" />
-  </a>
-</div>
+# Olá, sou Pedro Gomes
 
-**Estudante de Análise e Desenvolvimento de Sistemas** · São José dos Campos, Brasil
+Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI na Embraer, em São José dos Campos. Meu foco de desenvolvimento é Java e backend. Também uso GitHub Copilot como apoio em tarefas de programação e projetos pessoais.
 
-Desenvolvo soluções focadas em **Java** e **Programação Orientada a Objetos (POO)**, aplicando conceitos de arquitetura limpa e lógica de programação.
+## Foco atual
 
-Atualmente, atuo como estagiário na **Embraer**, onde auxilio na análise e resolução de problemas operacionais, otimização de planilhas e relatórios, e suporte a sistemas de gestão e clientes internos. Essa experiência prática fortalece minha capacidade analítica para traduzir desafios do dia a dia em soluções de software eficientes.
+- Java, orientação a objetos e fundamentos de desenvolvimento de software
+- Curso Java COMPLETO, do professor Nélio Alves
+- Projetos práticos para evoluir em desenvolvimento backend
+- Experiência complementar com Salesforce e automação de processos
 
-### Agora
+## Projetos em destaque
 
-* 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
-* ✈️ Estagiário na **Embraer** 
-* ☕ Estudando **Java & POO** (Prof. Nélio Alves)
-* 🌐 **Inglês Intermediário**
+### [Games Backlog](https://github.com/igomesz/games-backlog) — projeto pessoal
+Aplicação de console em Java 17 para cadastrar jogos, acompanhar status e horas jogadas e consultar estatísticas. Usa MySQL, JDBC, CRUD com PreparedStatement, padrão DAO, validação, exceções próprias, Streams, lambdas, List, Set e Map.
 
----
+### [Workshop Spring Boot 4 + JPA](https://github.com/igomesz/workshop-springboot4-jpa) — projeto de curso
+Projeto desenvolvido durante o curso Java COMPLETO, do professor Nélio Alves. API REST para pedidos, com Spring Boot 4, Spring Data JPA/Hibernate, PostgreSQL, Maven e Docker; inclui organização em camadas e deploy no Northflank.
 
-### Ferramentas & Tecnologias
+### [Minha Rotina](https://github.com/igomesz/minha-rotina) — projeto pessoal
+Aplicação web de rotina, tarefas e Pomodoro, criada com apoio do GitHub Copilot e publicada na Vercel. React, Vite, Supabase e PWA; inclui autenticação e sincronização de dados. O app já tem 16 contas criadas.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,git,idea" alt="Ferramentas e Tecnologias" />
-  </a>
-</p>
+## Tecnologias e ferramentas
+
+Java 17, orientação a objetos, JDBC, MySQL, Spring Boot, Spring Data JPA/Hibernate, PostgreSQL, Maven, React, Vite, Supabase, Git, GitHub, GitHub Copilot, IntelliJ IDEA e Salesforce.
+
+## Formação
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas — em andamento  
+Java COMPLETO — professor Nélio Alves — em andamento
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/pedrogomes-dev/) · [GitHub](https://github.com/igomesz)
